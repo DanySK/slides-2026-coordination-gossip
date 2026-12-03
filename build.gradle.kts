@@ -2,7 +2,7 @@ import org.jetbrains.kotlin.gradle.targets.js.dsl.KotlinJsTargetDsl
 import org.jetbrains.kotlin.gradle.targets.js.webpack.KotlinWebpackConfig
 
 plugins {
-    kotlin("multiplatform") version "2.4.21"
+    kotlin("multiplatform") version "2.5.0"
     id("it.unibo.collektive.collektive-plugin") version "31.0.0"
 }
 
